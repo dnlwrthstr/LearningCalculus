@@ -6,3 +6,4 @@ jax
 pandas
 nbformat
 plotly
+nbstripout

@@ -20,6 +20,12 @@ To run the notebooks, install the required dependencies:
 pip install -r requirements.txt
 ```
 
+Notebook outputs are stripped automatically on commit, so running a notebook does not mark it as changed. After cloning, register the git filter once:
+
+```bash
+nbstripout --install --attributes .gitattributes
+```
+
 ## Technologies Used
 
 - Python
