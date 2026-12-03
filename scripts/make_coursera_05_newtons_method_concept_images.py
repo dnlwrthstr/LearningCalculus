@@ -11,10 +11,9 @@ Run from anywhere:  python scripts/make_coursera_05_newtons_method_concept_image
 from functools import partial
 
 import numpy as np
-import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, FancyArrowPatch
 
-from viz_style import (REPO, SURFACE, INK, INK2, MUTED, GRID, BLUE, BLUE_LIGHT, ORANGE, AQUA, SEQ,
+from viz_style import (REPO, SURFACE, INK, INK2, MUTED, BLUE, BLUE_LIGHT, ORANGE, AQUA, SEQ,
                        new_figure, grid, panel)
 from viz_style import save as _save
 
@@ -182,7 +181,7 @@ def sheet_00_newtons_method():
     ax.set_title("Where the update comes from")
 
     # --- card: the digits
-    lines = [f"`k   x_k            |x_k − √2|`"]
+    lines = ["`k   x_k            |x_k − √2|`"]
     for k, xk in enumerate(hist[:5]):
         lines.append(f"`{k}   {xk:<13.10f}  {abs(xk - np.sqrt(2)):.1e}`")
     lines += ["",
@@ -845,7 +844,7 @@ def sheet_05_newton_two_variables():
         lines.append(f"`{k}   {hist[k, 0]:.6e}`")
     lines += ["",
               "Other starts:  (2, −3) → (0, 0) too.",
-              f"x² + y² + (x⁴ + y⁴)/4 from (3, 3):",
+              "x² + y² + (x⁴ + y⁴)/4 from (3, 3):",
               f"{steps} steps to ‖∇f‖ < 10⁻⁸."]
     panel(fig.add_subplot(gs[1, 2]), "The iterates from (4, 4)", lines, spacing=0.058,
           fontsize=12)

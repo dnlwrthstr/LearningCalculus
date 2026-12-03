@@ -606,7 +606,6 @@ def sheet_04_log_loss_part_1():
 # ================================================================ notebook 04 part 2
 def sheet_04_log_loss_part_2():
     P = sp.symbols("P", positive=True)
-    G = P ** 7 * (1 - P) ** 3
     logG = 7 * sp.log(P) + 3 * sp.log(1 - P)
     expr = P ** 3 * (1 - P) ** 2 * (P + sp.Rational(1, 2)) ** 4 * (2 - P) ** 3
     len_direct = len(str(sp.expand(sp.diff(expr, P))))

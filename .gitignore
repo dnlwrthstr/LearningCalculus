@@ -1,5 +1,18 @@
-.idea/
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-.ipynb_checkpoints
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Course videos (transcribed locally, never committed)
+coursera/videos/

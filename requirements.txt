@@ -1,9 +1,14 @@
-sympy
+# Core libraries for running the notebooks
+jupyter
 numpy
-matplotlib
-ipykernel
-jax
 pandas
+matplotlib
+sympy
 nbformat
-plotly
 nbstripout
+
+# Used by some notebooks and the course labs (coursera/C2_W*)
+matplotlib-venn
+plotly
+scikit-learn
+jax

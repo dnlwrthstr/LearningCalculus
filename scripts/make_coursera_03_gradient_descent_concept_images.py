@@ -13,7 +13,7 @@ from functools import partial
 import numpy as np
 import pandas as pd
 
-from viz_style import (REPO, SURFACE, INK, INK2, MUTED, GRID, BLUE, BLUE_LIGHT, ORANGE, AQUA, SEQ,
+from viz_style import (REPO, SURFACE, INK, INK2, MUTED, BLUE, BLUE_LIGHT, ORANGE, AQUA, SEQ,
                        new_figure, grid, panel)
 from viz_style import save as _save
 from matplotlib.colors import LinearSegmentedColormap
@@ -836,7 +836,7 @@ def sheet_06_least_squares():
         f"eigenvalues λ = {eig[0]:.3f} and {eig[1]:.3f}",
         "",
         f"Stable only for α < 2/λmax = {a_crit:.4f}.",
-        f"Slowest direction shrinks by 1 − αλmin",
+        "Slowest direction shrinks by 1 − αλmin",
         f"= {1 - 0.02 * eig[0]:.4f} per step at α = 0.02,",
         "hence over a thousand steps: a long,",
         "narrow valley (ill-conditioned).",
